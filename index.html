@@ -54,7 +54,7 @@
 		<a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar"><i></i></a>
 		<aside id="colorlib-aside" role="complementary" class="border js-fullheight">
 			<div class="text-center">
-				<div class="author-img" style="background-image: url(images/tauko.jpg);"></div>
+				<div class="author-img" style="background-image: url(images/profile.jpg);"></div>
 				<h1 id="colorlib-logo"><a href="index.html">Ricky Gole</a></h1>
 				<span class="position">M.S. Researcher, ML Evaluation</span>
 			</div>
@@ -90,7 +90,7 @@
 									<strong>Ricky Gole</strong> is a machine learning researcher completing an M.S. in Advanced Computing at Morgan State University (4.0 GPA, graduating December 2026). He evaluates ML systems for the failures that benchmark scores hide, across clinical LLMs, educational retrieval, dialect bias, and cloud security.
 								</p>
 								<p>
-									In 2026 he had three first-author papers accepted at <strong>IEEE ICDM, EDM, and IEEE Cloud Summit</strong>. He designs ablations to falsify his own hypotheses and ships code that recomputes every headline number from raw predictions.
+									In 2026 he had first-author papers accepted at <strong>IEEE ICDM, EDM, IEEE Cloud Summit, and the IEEE BIBM workshop</strong>. He designs ablations to falsify his own hypotheses and ships code that recomputes every headline number from raw predictions.
 								</p>
 								<p>
 									Before graduate school he earned a B.S. in Computer Information Systems and Financial Economics from Caldwell University and worked in SOC monitoring and IT infrastructure.
@@ -101,7 +101,7 @@
 
 					<div class="row stats">
 						<div class="col-md-3 col-sm-6 col-xs-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="stat"><span class="num">5</span><span class="stat-label">Papers at IEEE, ACM &amp; EDM</span></div>
+							<div class="stat"><span class="num">7</span><span class="stat-label">Peer-reviewed papers</span></div>
 						</div>
 						<div class="col-md-3 col-sm-6 col-xs-6 animate-box" data-animate-effect="fadeInLeft">
 							<div class="stat"><span class="num">10+</span><span class="stat-label">Research projects</span></div>
@@ -178,7 +178,7 @@
 									</div>
 									<div class="fc-face fc-back">
 										<h4>Convergent Failure Auditing of Clinical LLM Ensembles</h4>
-										<ul><li>Evaluated five models (Llama-3-8B, Qwen-2.5-7B, Gemma-3n, GPT-4o, DeepSeek-V3) on 4,089 MedQA and MedMCQA questions. Models pick the same wrong answer far more than independence predicts (24.6% unanimous-wrong vs. 1.23% chance, a 19.9x gap).</li> <li>A distractor-letter shuffle showed the failure is content-driven, not a letter-position artifact.</li> <li>Built a parameter-free safety routing rule reaching 96.1% precision on MedQA at 6.7 to 8.0% human-review cost.</li></ul>
+										<ul><li>Evaluated five models (Llama-3-8B, Qwen-2.5-7B, Gemma-3n, GPT-4o, DeepSeek-V3) on 4,089 MedQA and MedMCQA questions. Models pick the same wrong answer far more than independence predicts: on the 57 MedQA questions all five got wrong, all five chose the same wrong answer on 14 (24.6% vs. 1.23% chance, a 19.9x gap).</li> <li>A distractor-letter shuffle showed the failure is content-driven, not a letter-position artifact.</li> <li>Built a parameter-free safety routing rule reaching 96.1% precision on MedQA at 6.7 to 8.0% human-review cost.</li></ul>
 										<span class="fc-hint">Tap to flip back <i class="fa fa-refresh" aria-hidden="true"></i></span>
 									</div>
 								</div>
@@ -382,9 +382,14 @@
 							</div>
 
 							<div class="pub">
+									<span class="venue">IEEE BIBM 2026 (Workshop)</span>
+									<b>R. Gole</b>, O. Soji-John, G. Chambers, S. Iweha, P. Blake, J. Dacon. <i>Diagnosing and Mitigating Modality Dominance in Multi-Omic Antidepressant Response Prediction.</i>
+									<span class="status">Accepted</span>
+								</div>
+
+								<div class="pub">
 								<span class="venue">IEEE Cloud Summit 2026</span>
-								<b>R. Gole</b>, V. Heydari. <i>Mitigating Confused Deputy Attacks in AWS Cross-Account IAM Roles Through ExternalId Enforcement.</i>
-								<span class="status">Accepted</span>
+								<b>R. Gole</b>, V. Heydari. <a href="https://doi.org/10.1109/cloudsummit68932.2026.00032" target="_blank" rel="noopener"><i>Mitigating Confused Deputy Attacks in AWS Cross-Account IAM Roles Through ExternalId Enforcement.</i></a>
 							</div>
 
 							<div class="pub">
@@ -481,7 +486,47 @@
 								<div class="card-links"><a href="https://github.com/Rickygole/Thermal-Last-Mile" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> Code</a><a href="https://web-eta-ecru-13.vercel.app" target="_blank" rel="noopener"><i class="fa fa-external-link" aria-hidden="true"></i> Live demo</a></div>
 							</div>
 						</div>
-					</div>
+					<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+								<div class="project-card">
+									<h3><a href="https://github.com/Rickygole/worldseed" target="_blank" rel="noopener">worldseed</a></h3>
+									<p>Counterfactual decision engine: load a real place, change it, and search for the fix. Nemotron on Nebius Token Factory, 36,610-node road graph, deterministic two-stage search.</p>
+									<div class="tags"><span class="tag">TypeScript</span><span class="tag">Nemotron</span><span class="tag">Graph search</span></div>
+									<div class="card-links"><a href="https://github.com/Rickygole/worldseed" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> Code</a><a href="https://worldseed-mu.vercel.app" target="_blank" rel="noopener"><i class="fa fa-external-link" aria-hidden="true"></i> Live demo</a></div>
+								</div>
+							</div>
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+								<div class="project-card">
+									<h3><a href="https://github.com/Rickygole/LedgerLine" target="_blank" rel="noopener">LedgerLine</a></h3>
+									<p>Initiative reporting for NYC Council Finance: organizations file reports, Finance reviews, flags and exports. Not an official NYC system; all data is seeded.</p>
+									<div class="tags"><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Civic Tech</span></div>
+									<div class="card-links"><a href="https://github.com/Rickygole/LedgerLine" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> Code</a><a href="https://ledgerline-eosin.vercel.app" target="_blank" rel="noopener"><i class="fa fa-external-link" aria-hidden="true"></i> Live demo</a></div>
+								</div>
+							</div>
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+								<div class="project-card">
+									<h3><a href="https://github.com/Rickygole/necromancer" target="_blank" rel="noopener">necromancer</a></h3>
+									<p>Differential verification workbench for legacy COBOL migration. A compiled COBOL program is the oracle, and every disagreement with the Python twin is shown field by field.</p>
+									<div class="tags"><span class="tag">Python</span><span class="tag">COBOL</span><span class="tag">Verification</span></div>
+									<div class="card-links"><a href="https://github.com/Rickygole/necromancer" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> Code</a></div>
+								</div>
+							</div>
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+								<div class="project-card">
+									<h3><a href="https://github.com/Rickygole/overruled" target="_blank" rel="noopener">overruled</a></h3>
+									<p>Forge app that checks new Jira work against recorded team decisions, and stays quiet when it cannot prove a conflict.</p>
+									<div class="tags"><span class="tag">JavaScript</span><span class="tag">Atlassian Forge</span></div>
+									<div class="card-links"><a href="https://github.com/Rickygole/overruled" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> Code</a></div>
+								</div>
+							</div>
+						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+								<div class="project-card">
+									<h3><a href="https://github.com/Rickygole/clinical-component-test" target="_blank" rel="noopener">clinical-component-test</a></h3>
+									<p>Pre-release checks for clinical AI systems that combine components: ensemble agreement and the effect of each added data layer. Archived on Zenodo.</p>
+									<div class="tags"><span class="tag">Python</span><span class="tag">Clinical AI</span><span class="tag">Evaluation</span></div>
+									<div class="card-links"><a href="https://github.com/Rickygole/clinical-component-test" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> Code</a></div>
+								</div>
+							</div>
+						</div>
 				</div>
 			</section>
 
@@ -738,7 +783,13 @@
 						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
 							<figure><a href="images/3CED7D79-02E7-43C7-9D3A-62F194D0B457.jpg" target="_blank" rel="noopener"><img src="images/3CED7D79-02E7-43C7-9D3A-62F194D0B457.jpg" alt="Commencement day celebration with family" loading="lazy" /></a><figcaption>Commencement day with family</figcaption></figure>
 						</div>
-					</div>
+					<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
+								<figure><a href="images/graduation-masters.jpg" target="_blank" rel="noopener"><img src="images/graduation-masters.jpg" alt="Master's graduation" loading="lazy" /></a><figcaption>Master's graduation, Morgan State University</figcaption></figure>
+							</div>
+						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
+								<figure><a href="images/ieee-bibm-2026-dallas.jpg" target="_blank" rel="noopener"><img src="images/ieee-bibm-2026-dallas.jpg" alt="At IEEE BIBM 2026 in Dallas" loading="lazy" /></a><figcaption>IEEE BIBM 2026, Dallas</figcaption></figure>
+							</div>
+						</div>
 				</div>
 			</section>
 
